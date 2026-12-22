@@ -6,6 +6,7 @@ on:
       - "feature/**"
       - develop
       - master
+      - "fix/**"
   pull_request:
     branches:
       - develop
