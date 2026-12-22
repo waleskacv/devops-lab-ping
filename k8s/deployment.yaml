@@ -18,6 +18,8 @@ spec:
       labels:
         app: devops-lab-ping
     spec:
+      imagePullSecrets:
+        - name: ghcr-secret
       containers:
         - name: ping
           image: ghcr.io/waleskacv/devops-lab-ping:placeholder
